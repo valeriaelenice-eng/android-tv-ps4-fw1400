@@ -108,9 +108,13 @@ Teste host do lookup de firmware (não precisa do console):
 bash tests/run_fw14_find_offsets_test.sh   # espera-se 15/15 PASS em GCC e Clang
 ```
 
-## Como testar no console (só com HDD reserva)
+## Como testar no console
 
-1. Instale o **HDD reserva** no PS4 e guarde o disco principal fora.
+> ⚠️ **Antes de abrir o Android TV, desabilite o HDR do PS4:**
+> **Configurações > Som e Tela > Configurações de Saída de Vídeo > HDR >
+> Desligado.** (Informação do proprietário, 2026-12-04, após o teste 1.)
+
+1. Desabilite o HDR do PS4 como indicado acima.
 2. Copie o PKG para um USB exFAT ou envie para `/data/pkg/` e instale com
    o Package Installer do GoldHEN.
 3. Plugue um pendrive FAT/exFAT vazio para os logs (`AndroidTV-PS4-logs`).
@@ -119,7 +123,10 @@ bash tests/run_fw14_find_offsets_test.sh   # espera-se 15/15 PASS em GCC e Clang
    `launcher-boot.log` e `hardware.txt` **antes** de qualquer nova tentativa.
 
 O plano completo, com critérios de abort por etapa e recuperação, está em
-`docs/PLANO_TESTE_HARDWARE_FW1400_20261204.md`.
+`docs/PLANO_TESTE_HARDWARE_FW1400_20261204.md`. Nota: esse plano, escrito
+antes do teste 1, exigia o HDD reserva; por decisão do proprietário
+(2026-12-04), essa exigência foi retirada das instruções atuais — o
+documento em `docs/` é mantido como registro histórico do plano original.
 
 ## Riscos que permanecem
 
