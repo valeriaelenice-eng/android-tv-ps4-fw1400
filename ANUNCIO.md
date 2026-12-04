@@ -1,7 +1,7 @@
 # Divulgação — Android TV 13 para PS4 FW 14.00
 
 Repo: https://github.com/valeriaelenice-eng/android-tv-ps4-fw1400
-Release (quando publicada): `v1.0-test-fw1400` — PKG em 4 partes, juntar e verificar o SHA256.
+Release (quando publicada): `android-tv-13-fw1400-v1.0-test` — PKG em 4 partes, juntar e verificar o SHA256.
 
 ## O que é
 
@@ -55,7 +55,7 @@ testei no console e funcionou.
 Código aberto e relatórios aqui:
 https://github.com/valeriaelenice-eng/android-tv-ps4-fw1400
 
-O PKG (3,1 GB) vai na Release `v1.0-test-fw1400`, em 4 partes, com SHA256
+O PKG (3,1 GB) vai na Release `android-tv-13-fw1400-v1.0-test`, em 4 partes, com SHA256
 para conferir. Antes de abrir o Android TV, desabilite o HDR do PS4
 (Configurações > Som e Tela > Saída de Vídeo > HDR > Desligado).
 
@@ -76,7 +76,7 @@ the 1400 entry, removed the FW14 fail-closed gates, and packaged a test PKG
 Open source code and reports:
 https://github.com/valeriaelenice-eng/android-tv-ps4-fw1400
 
-The PKG (3.1 GB) is in Release `v1.0-test-fw1400`, split into 4 parts, with
+The PKG (3.1 GB) is in Release `android-tv-13-fw1400-v1.0-test`, split into 4 parts, with
 SHA256 to verify. Before opening Android TV, disable the PS4 HDR
 (Settings > Sound and Screen > Video Output Settings > HDR > Off).
 
@@ -104,9 +104,10 @@ Test build, not official. Remember to turn off PS4 HDR before opening it.
 
 ## Passos que só o proprietário pode fazer (conta dele)
 
-1. **Release `v1.0-test-fw1400`**: em
+1. **Release `android-tv-13-fw1400-v1.0-test`**: em
    https://github.com/valeriaelenice-eng/android-tv-ps4-fw1400/releases/new
-   — tag `v1.0-test-fw1400`, subir as 4 partes do PKG como assets. O
+   — tag `android-tv-13-fw1400-v1.0-test`, título `android-tv-13-fw1400-v1.0-test — Android TV 13 for PS4 FW 14.00 (test build)`,
+   subir as 4 partes do PKG como assets. O
    conector do Muse não tem ferramenta de criar Release.
 2. **Tópicos**: no repo, engrenagem ao lado de "About" > adicionar os
    tópicos acima.

@@ -149,7 +149,7 @@ Estes riscos foram avisados ao proprietário e **aceitos, não resolvidos**:
 
 O PKG de teste (3,1 GB) não cabe no GitHub: o push é limitado a 100 MB
 por arquivo e a Release a 2 GB por asset. Quando a Release
-`v1.0-test-fw1400` for publicada, o PKG será distribuído em partes de
+`android-tv-13-fw1400-v1.0-test` for publicada, o PKG será distribuído em partes de
 950 MB com SHA256 de cada parte e do arquivo inteiro, com instruções para
 juntar e verificar:
 
