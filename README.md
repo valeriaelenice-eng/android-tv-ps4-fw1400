@@ -183,11 +183,10 @@ certutil -hashfile Android-TV-for-PS4.pkg SHA256
 - O PKG de teste (ver acima) e nenhum binário grande.
 - `kernel.bin` / dumps de firmware, chaves, segredos ou dados pessoais.
 - Pastas de backup e arquivos temporários de build.
-- O código-fonte completo do loader ainda está pendente de upload
-  (ver `src/README.md`): este repositório já contém os relatórios, os
-  testes host, o script de remoção das travas e a documentação da entrada
-  1400. O código-fonte modificado será adicionado em `src/` assim que o
-  acesso ao PC de desenvolvimento for restabelecido.
+
+O código-fonte modificado já está em `src/` (produção, staging e
+android-tv-dev), copiado do PC de desenvolvimento em 2026-12-04 com
+hashes conferidos — ver `src/README.md`.
 
 ## Estrutura
 
@@ -200,5 +199,5 @@ certutil -hashfile Android-TV-for-PS4.pkg SHA256
 ├── tests/     teste host de find_offsets_by_fw(1400) e teste pós-remoção
 ├── tools/     script de remoção das travas FW14 (documenta cada remoção)
 ├── patches/   entrada 1400 da fw_table, documentada
-└── src/       código-fonte modificado (pendente de upload — ver src/README.md)
+└── src/       código-fonte modificado (ver src/README.md)
 ```
