@@ -1,0 +1,56 @@
+# Pacotes e binários
+*.pkg
+*.bin
+*.elf
+*.o
+*.a
+*.so
+*.ko
+*.img
+*.iso
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.xz
+*.part-*
+
+# Dumps e firmware (nunca subir)
+kernel.bin
+*.dump
+*.fw
+dump/
+dumps/
+14.00/
+
+# Build e temporários
+build/
+out/
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
+*.swp
+*~
+
+# Backups
+BACKUP_*/
+backup/
+backups/
+
+# Pessoal / segredos
+.env
+*.pem
+*.key
+id_rsa*
+credentials*
+*secret*
+.ssh/
+
+# Editor / SO
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
